@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Safarnama Travels | Explore the World</title>
+
+    <link rel="stylesheet" href="style3.css">
+    
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                <span>✈</span> safarnama Travels
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#offers">Offers</a></li>
+    <li><a href="#about">About Us</a></li>
+</ul>
+            <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+    ☰
+</button>
+
+            <a href="#contact" class="nav-button">Book Now ↗</a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                YOUR JOURNEY BEGINS HERE
+            </span>
+
+            <h1>
+                Explore the World,
+                <span>Find Yourself.</span>
+            </h1>
+
+            <p>
+                Discover breathtaking destinations, experience
+                new cultures, and create memories that last forever.
+                Your next adventure is just a click away.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="primary-btn">
+                    Explore Destinations →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>150+</h3>
+                    <p>Destinations</p>
+                </div>
+
+                <div>
+                    <h3>10K+</h3>
+                    <p>Happy Travelers</p>
+                </div>
+
+                <div>
+                    <h3>4.9/5</h3>
+                    <p>Traveler Rating</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85"
+                alt="Beautiful Santorini island in Greece">
+
+            <div class="image-card">
+                <span>🌍</span>
+                <div>
+                    <h4>Your next adventure</h4>
+                    <p>Somewhere beautiful</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+<!-- Smart Trip Planner -->
+<section class="trip-planner" id="planner">
+
+    <div class="planner-heading">
+        <span class="section-tag">PLAN YOUR NEXT ADVENTURE</span>
+        <h2>Where do you want to <span>go?</span></h2>
+        <p>Find a destination that matches your travel dreams.</p>
+    </div>
+
+    <form class="planner-form" id="plannerForm">
+
+        <div class="planner-field">
+            <label for="tripDestination">Destination</label>
+
+            <select id="tripDestination" required>
+                <option value="">Choose a destination</option>
+                <option value="Bali">Bali</option>
+                <option value="Swiss Alps">Swiss Alps</option>
+                <option value="Amalfi Coast">Amalfi Coast</option>
+                <option value="Goa">Goa</option>
+            </select>
+        </div>
+
+        <div class="planner-field">
+            <label for="tripDate">Travel Date</label>
+            <input type="date" id="tripDate" required>
+        </div>
+
+        <div class="planner-field">
+            <label for="tripPeople">Travelers</label>
+
+            <select id="tripPeople">
+                <option value="1">1 Traveler</option>
+                <option value="2">2 Travelers</option>
+                <option value="3">3 Travelers</option>
+                <option value="4">4 Travelers</option>
+                <option value="5">5+ Travelers</option>
+            </select>
+        </div>
+
+        <div class="planner-field">
+            <label for="tripBudget">Budget per person</label>
+
+            <select id="tripBudget">
+                <option value="15000">Under ₹15,000</option>
+                <option value="25000">Under ₹25,000</option>
+                <option value="50000">Under ₹50,000</option>
+                <option value="100000">Any Budget</option>
+            </select>
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Find My Trip →
+        </button>
+
+    </form>
+
+    <div id="plannerResult" class="planner-result" aria-live="polite"></div>
+
+</section>
+
+    <!-- Destinations Section -->
+    <section class="destinations section" id="destinations">
+
+        <div class="section-heading">
+            <span class="section-tag">EXPLORE THE WORLD</span>
+
+            <h2>Popular <span>Destinations</span></h2>
+
+            <p>
+                From peaceful beaches to magical mountains,
+                find the perfect place for your next escape.
+            </p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=85"
+                    alt="Tropical Bali landscape">
+
+                <div class="destination-info">
+                    <span>INDONESIA</span>
+                    <h3>Bali</h3>
+                    <p>🌴 Tropical paradise</p>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=85"
+                    alt="Beautiful northern lights">
+
+                <div class="destination-info">
+                    <span>SWITZERLAND</span>
+                    <h3>Swiss Alps</h3>
+                    <p>🏔 Mountain escape</p>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=85"
+                    alt="Colorful coastal Italian village">
+
+                <div class="destination-info">
+                    <span>ITALY</span>
+                    <h3>Amalfi Coast</h3>
+                    <p>🌊 Coastal beauty</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- Special Offers -->
+<section class="offers section" id="offers">
+
+    <div class="section-heading">
+        <span class="section-tag">EXCLUSIVE TRAVEL DEALS</span>
+
+        <h2>Special <span>Offers</span></h2>
+
+        <p>
+            Make your dream vacation more affordable
+            with our exciting travel deals.
+        </p>
+    </div>
+
+    <div class="offer-grid">
+
+        <div class="offer-card offer-bali">
+            <div class="offer-badge">SAVE 20%</div>
+
+            <div class="offer-content">
+                <span>BEACH GETAWAY</span>
+                <h3>Escape to Bali</h3>
+
+                <p>5 days of tropical beauty and relaxation.</p>
+
+                <div class="offer-price">
+                    <del>₹24,999</del>
+                    <strong>₹19,999</strong>
+                </div>
+
+                <a href="#contact" class="offer-btn">
+                    Grab This Deal →
+                </a>
+            </div>
+        </div>
+
+        <div class="offer-card offer-switzerland">
+            <div class="offer-badge">SAVE 15%</div>
+
+            <div class="offer-content">
+                <span>MOUNTAIN ESCAPE</span>
+                <h3>Magical Switzerland</h3>
+
+                <p>7 days of scenic mountains and beautiful lakes.</p>
+
+                <div class="offer-price">
+                    <del>₹59,999</del>
+                    <strong>₹50,999</strong>
+                </div>
+
+                <a href="#contact" class="offer-btn">
+                    Grab This Deal →
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+    <!-- About Section -->
+    <section class="about section" id="about">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85"
+                alt="Majestic mountains surrounded by clouds">
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-tag">WHY CHOOSE US</span>
+
+            <h2>
+                Travel More.<br>
+                <span>Worry Less.</span>
+            </h2>
+
+            <p>
+                At Safarnama Travels, we believe every journey should
+                be extraordinary. We help you discover amazing
+                places with personalized travel experiences.
+            </p>
+
+            <div class="about-feature">
+                <span>✦</span>
+                <div>
+                    <h4>Personalized Trips</h4>
+                    <p>Travel plans designed around your dreams.</p>
+                </div>
+            </div>
+
+            <div class="about-feature">
+                <span>✦</span>
+                <div>
+                    <h4>Best Travel Experiences</h4>
+                    <p>Explore beautiful places with confidence.</p>
+                </div>
+            </div>
+
+            <a href="#packages" class="primary-btn">
+                Discover Our Packages →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Packages Section -->
+    <section class="packages section" id="packages">
+
+        <div class="section-heading">
+            <span class="section-tag">TRAVEL YOUR WAY</span>
+
+            <h2>Choose Your <span>Adventure</span></h2>
+
+            <p>
+                Find a travel package that matches your
+                dream destination and travel style.
+            </p>
+        </div>
+
+        <div class="package-grid">
+
+            <div class="package-card">
+                <div class="package-icon">🏖️</div>
+                <h3>Beach Escape</h3>
+                <p>Relax by crystal-clear waters and beautiful beaches.</p>
+                <h4>Starting from ₹12,999</h4>
+                <a href="#contact">Explore Package →</a>
+            </div>
+
+            <div class="package-card featured">
+                <div class="popular-label">MOST POPULAR</div>
+                <div class="package-icon">🏔️</div>
+                <h3>Mountain Adventure</h3>
+                <p>Experience breathtaking mountains and peaceful nature.</p>
+                <h4>Starting from ₹18,999</h4>
+                <a href="#contact">Explore Package →</a>
+            </div>
+
+            <div class="package-card">
+                <div class="package-icon">🌆</div>
+                <h3>City Explorer</h3>
+                <p>Discover exciting cities, culture, food, and nightlife.</p>
+                <h4>Starting from ₹15,999</h4>
+                <a href="#contact">Explore Package →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="cta">
+
+        <div class="cta-content">
+            <span>YOUR NEXT CHAPTER STARTS HERE</span>
+
+            <h2>Ready to Make Memories?</h2>
+
+            <p>
+                Let us help you plan your next unforgettable journey.
+            </p>
+
+            <a href="#contact" class="cta-button">
+                Plan Your Trip ✈
+            </a>
+        </div>
+
+    </section>
+    <!-- Customer Reviews -->
+<section class="reviews section" id="reviews">
+
+    <div class="section-heading">
+        <span class="section-tag">TRAVELER STORIES</span>
+
+        <h2>Memories That <span>Last Forever</span></h2>
+
+        <p>See what our travelers say about their journeys.</p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "Our Bali trip was absolutely amazing!
+                Everything was organized perfectly.
+                We had the best vacation ever."
+            </p>
+
+            <div class="review-person">
+                <div class="review-avatar">P</div>
+                <div>
+                    <h4>Priya Sharma</h4>
+                    <span>Bali Traveler</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "The Swiss Alps package was beautiful.
+                The entire experience was smooth,
+                comfortable, and unforgettable."
+            </p>
+
+            <div class="review-person">
+                <div class="review-avatar">R</div>
+                <div>
+                    <h4>Rahul Mehta</h4>
+                    <span>Switzerland Traveler</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "Loved the personalized itinerary
+                and beautiful hotels. Luna Travels
+                made our family holiday special."
+            </p>
+
+            <div class="review-person">
+                <div class="review-avatar">A</div>
+                <div>
+                    <h4>Aditi Verma</h4>
+                    <span>Family Traveler</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Booking Section -->
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+            <span class="section-tag">LET'S PLAN YOUR TRIP</span>
+
+            <h2>Start Your <span>Journey</span></h2>
+
+            <p>
+                Tell us where you want to go.
+                Your dream vacation starts here.
+            </p>
+        </div>
+
+        <form class="booking-form" action="#">
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="destination">Destination</label>
+                <select id="destination" required>
+                    <option value="">Choose destination</option>
+                    <option>Bali</option>
+                    <option>Swiss Alps</option>
+                    <option>Amalfi Coast</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Travel Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Plan My Trip →
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                <span>✈</span> Safarnama Travels
+            </a>
+
+            <p>
+                Making every journey a beautiful memory.
+            </p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Safarnama Travels. Made with 💜 for travelers.
+        </div>
+
+    </footer>
+    <!-- WhatsApp Booking Button -->
+<a
+    href="https://wa.me/919876543210?text=Hi%20Luna%20Travels!%20I%20want%20to%20plan%20a%20trip."
+    class="whatsapp-button"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact us on WhatsApp">
+    <span>☏</span>
+</a>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop"
+        aria-label="Back to top">
+    ↑
+</button>
+
+</body>
+</html>
